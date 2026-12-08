@@ -1,26 +1,35 @@
-<!-- Ini image and text  -->
-<p align="center"> 
-  <img align="center" src="https://github.com/Rhappy/Rhappy/blob/main/images/page_title.png?raw=true">
+<!-- Header -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="images/github-cabecalho-claro.png">
+    <img src="images/github-cabecalho-escuro.png" width="100%" alt="Hey there! Welcome to my GitHub (;">
+  </picture>
 </p>
 <p align="center">
-	How can we help each other? 😊
+  <samp>How can we help each other? 😊</samp>
 </p>
-<hr>
-<!-- readme.md -->
-<p align="center">
+
+<p align="center"><img src="images/github-divisoria.png" width="100%" alt=""></p>
+
+<!-- About -->
+<p align="center"><samp>
 🌱 Currently working in Data Engineering / Data Architecture. <br>
 🪐 Exploring App Development. <br>
 🤩 Expecting to grow and evolve in my knowledge. <br>
 👯 I'm looking to collaborate in projects and share my personal learning path. <br>
 ⚡ Fun fact: love web 1.0 designs!<br>
-🌎 PT | EN - 👓🎧🎙️ 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;   
-🌍 ES | IT | DE | FR - 👓
-</p>
+🌎 PT | EN - 👓🎧🎙️ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 🌍 ES | IT | DE | FR - 👓
+</samp></p>
 
-<hr>
+<p align="center"><img src="images/github-divisoria.png" width="100%" alt=""></p>
+
 <!-- Contact me -->
-<h3 align="center"> 📫 Contact me! </h3>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="images/github-faixa-contato-claro.png">
+    <img src="images/github-faixa-contato-escuro.png" width="560" alt="Track 01 · Contact me!">
+  </picture>
+</p>
 <div align="center">
 <table>
   <tr>
@@ -31,9 +40,15 @@
 </table>
 </div>
 
-<hr>
+<p align="center"><img src="images/github-divisoria.png" width="100%" alt=""></p>
+
 <!-- Languages and Tools -->
-<h3 align="center"> 🌌 Stack: </h3>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="images/github-faixa-stack-claro.png">
+    <img src="images/github-faixa-stack-escuro.png" width="560" alt="Track 02 · Stack">
+  </picture>
+</p>
 <div align="center">
 <table>
   <tr>
@@ -105,4 +120,4 @@
 </table>
 </div>
 
-<hr>
+<p align="center"><img src="images/github-divisoria.png" width="100%" alt=""></p>
